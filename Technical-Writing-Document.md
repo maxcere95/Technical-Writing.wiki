@@ -7,7 +7,8 @@ Testo di prova per il paragrafo 1
 Testo di prova per il paragrafo 2
 
 Segue illustrazione:
-![wzqsijelbigb1](https://github.com/user-attachments/assets/c7b36b89-1db5-4265-a418-fca47c67ccb0)
+![boat logo](https://github.com/user-attachments/assets/3c7fdc70-fb94-472c-93cb-29241189d0cd)
+
 
 ### Titolo 3
 
