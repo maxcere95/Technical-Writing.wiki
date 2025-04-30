@@ -1,3 +1,9 @@
+# Indice
+1. [Esempio Titolo](#esempio-titolo)
+2. [Immagine](#immagine)
+3. [Video](#video)
+4. [Contatto Mail](#contatto-mail)
+
 # Esempio Titolo
 
 Testo di prova per il paragrafo 1
@@ -18,11 +24,17 @@ Segue illustrazione:
 
 _Immagine creata da me tramite Inkscape_
 
-### Video
+## Video
 
-Testo di prova per il paragrafo 3
+Cliccare sul video per riprodurlo:
 
-#### Contatto Mail
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=9VAIFBs8qDY"> 
+		<img src="https://img.youtube.com/vi/9VAIFBs8qDY/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+## Contatto Mail
 
 [maxcere95@gmail.com](mailto:maxcere95@gmail.com)
 
