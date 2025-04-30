@@ -36,5 +36,7 @@ Cliccare sul video per riprodurlo:
 
 ## Contatto Mail
 
-[maxcere95@gmail.com](mailto:maxcere95@gmail.com)
+In caso di necessità, contattare il seguente indirizzo di posta elettronica:
+
+- [maxcere95@gmail.com](mailto:maxcere95@gmail.com)
 
