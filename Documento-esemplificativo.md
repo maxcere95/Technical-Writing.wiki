@@ -20,7 +20,8 @@ Testo di prova per il paragrafo 2
 
 Segue illustrazione:
 
-![boat logo](https://github.com/user-attachments/assets/3c7fdc70-fb94-472c-93cb-29241189d0cd)
+![batch_g1_Barca](https://github.com/user-attachments/assets/d0296f37-e186-4214-9b09-50860b6aad7f)
+
 
 _Immagine creata da me tramite Inkscape_
 
