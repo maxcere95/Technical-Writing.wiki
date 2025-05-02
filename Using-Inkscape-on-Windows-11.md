@@ -1,5 +1,12 @@
 # Inkscape on Windows 11: a quickstart guide
 
+# Index
+1. [What is Inkscape](#what-is-inkscape)
+2. [How to download](#task-1-how-to-download-inkscape-on-your-pc-using-chrome)
+3. [Draw a colored circle](#task-2-how-to-draw-a-circle-in-inkscape-with-coloured-stroke-and-fill)
+
+
+
 ## What is Inkscape?
 
 **Inkscape** is a free and open-source vector graphics editor used to create and edit illustrations, diagrams, logos, and complex designs. It supports the SVG (Scalable Vector Graphics) format and offers powerful drawing tools, path operations, text support, and more. 
