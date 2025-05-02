@@ -1,10 +1,10 @@
 # Indice
-1. [Esempio Titolo](#esempio-titolo)
+1. [Esempio Tabella](#esempio-tabella)
 2. [Immagine](#immagine)
 3. [Video](#video)
 4. [Contatto Mail](#contatto-mail)
 
-# Esempio Titolo
+# Esempio Tabella
 
 Testo di prova per il paragrafo 1
 
